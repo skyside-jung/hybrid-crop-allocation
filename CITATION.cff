@@ -1,8 +1,10 @@
 cff-version: 1.2.0
-message: "If you use this software, please cite it; version 1.0.0 is proposed; archival release and author metadata confirmation are pending."
+message: "If you use this software, please cite it; cite the archived version and verify its version-specific DOI on Zenodo."
 title: "Hybrid Agent-Based Crop Allocation and Spatial Refinement under Target-Area Constraints"
 version: 1.0.0
 type: software
+repository-code: "https://github.com/skyside-jung/hybrid-crop-allocation"
+url: "https://doi.org/10.5281/zenodo.24645444"
 authors:
   - family-names: Jung
     given-names: Nam-Su
