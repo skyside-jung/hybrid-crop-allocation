@@ -1,7 +1,7 @@
 cff-version: 1.2.0
-message: "If you use this software, please cite it; author metadata and version are provisional pending archival release."
+message: "If you use this software, please cite it; version 1.0.0 is proposed; archival release and author metadata confirmation are pending."
 title: "Hybrid Agent-Based Crop Allocation and Spatial Refinement under Target-Area Constraints"
-version: 0.9.2-review
+version: 1.0.0
 type: software
 authors:
   - family-names: Jung

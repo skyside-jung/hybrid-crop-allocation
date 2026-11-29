@@ -1,6 +1,6 @@
 # Hybrid Agent-Based Crop Allocation and Spatial Refinement under Target-Area Constraints
 
-Version 0.9.2-review — public GitHub review snapshot; archival release pending rights and integrity checks. Numerical replication package for Paper 1; no Paper 2 API modules or credentials. Includes frozen empirical inputs, readable CSV exports, archived simulation results, scripts, and non-map Figures 3 and 7. Original workbook and income spreadsheets remain in the private archive. The spatial add-on is separately gated pending reuse permission.
+Version 1.0.0 (proposed archival release) — public GitHub review snapshot; publication pending rights and final release checks. Numerical replication package for Paper 1; no Paper 2 API modules or credentials. Includes frozen empirical inputs, readable CSV exports, archived simulation results, scripts, and non-map Figures 3 and 7. Original workbook and income spreadsheets remain in the private archive. The spatial add-on is separately gated pending reuse permission.
 
 ## Run (Windows, Python 3.12)
 ```cmd
