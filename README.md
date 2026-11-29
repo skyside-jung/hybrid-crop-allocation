@@ -1,6 +1,6 @@
 # Hybrid Agent-Based Crop Allocation and Spatial Refinement under Target-Area Constraints
 
-Version 0.9.2-review — prepared for author review, not yet published. Numerical replication package for Paper 1; no Paper 2 API modules or credentials. Includes frozen empirical inputs, readable CSV exports, archived simulation results, scripts, and non-map Figures 3 and 7. Original workbook and income spreadsheets remain in the private archive. The spatial add-on is separately gated pending reuse permission.
+Version 0.9.2-review — public GitHub review snapshot; archival release pending rights and integrity checks. Numerical replication package for Paper 1; no Paper 2 API modules or credentials. Includes frozen empirical inputs, readable CSV exports, archived simulation results, scripts, and non-map Figures 3 and 7. Original workbook and income spreadsheets remain in the private archive. The spatial add-on is separately gated pending reuse permission.
 
 ## Run (Windows, Python 3.12)
 ```cmd
@@ -28,4 +28,4 @@ Scripts overwrite archived outputs. The 2,800 ABM runs include repeated conditio
 Only after spatial reuse approval, copy the two GeoPackages from the spatial add-on into the repository root, and its figures into `figures/`. Run `python generate_maps.py` and `python generate_extra_figures.py`. Figure 6 regeneration may differ in layout. Figure 7 can be regenerated independently without geometry: `python generate_figure7.py`. Source parcel IDs are omitted, but geometry is not anonymous.
 
 ## Publication
-See DATA_LICENSE.md and RELEASE_CHECKLIST.md. Author-owned original code is licensed under MIT and author-owned original research data under CC BY 4.0. External and jointly owned material is excluded from these grants; see DATA_LICENSE.md. DOI and author metadata remain provisional. The checksum manifest must be regenerated after these metadata edits. Private GitHub review repository: https://github.com/skyside-jung/hybrid-crop-allocation . No public release or Zenodo DOI has been assigned.
+See DATA_LICENSE.md and RELEASE_CHECKLIST.md. Author-owned original code is licensed under MIT and author-owned original research data under CC BY 4.0. External and jointly owned material is excluded from these grants; see DATA_LICENSE.md. DOI and author metadata remain provisional. The existing checksum manifest is provisional and must be regenerated against the actual tracked files before archival release. Public GitHub review repository: https://github.com/skyside-jung/hybrid-crop-allocation . No tagged archival release or Zenodo DOI has been assigned. Do not interpret public availability as permission to redistribute third-party material.
