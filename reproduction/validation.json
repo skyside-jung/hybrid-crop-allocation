@@ -1,0 +1,15 @@
+{
+  "recorded_states": 400,
+  "parcels": 110,
+  "matched_cells": 44000,
+  "total_cells": 44000,
+  "seed": 17,
+  "initial_differs_from_record0": 1,
+  "period2_tail_start_record": 108,
+  "period2_switching_agent": [
+    2
+  ],
+  "inherited_suitability_mismatch_at_final": 70,
+  "eligible_undirected_edges": 2453,
+  "total_area_are": 1706.4299999999998
+}

@@ -1,0 +1,11 @@
+{
+  "legacy_cells_matched": 44000,
+  "legacy_cells_total": 44000,
+  "paired_cases_verified": 100,
+  "paired_all_area_feasible": true,
+  "paired_all_suitability_preserved": true,
+  "paired_all_adjusted_connectivity_improved": true,
+  "paired_before_mean": 0.26168247682980567,
+  "paired_after_mean": 0.4050137526715782,
+  "scope": "Replayed historical trajectory from distributed frozen inputs (not original workbook extraction) and independently recomputed metrics for archived paired allocations; not full independent rerun of all ABM/MILP experiments."
+}
